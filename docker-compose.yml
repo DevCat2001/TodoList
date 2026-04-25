@@ -1,0 +1,6 @@
+services:
+  todolist.api:
+    image: ${DOCKER_REGISTRY-}todolistapi
+    build:
+      context: .
+      dockerfile: src/TodoList.Api/Dockerfile

@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TodoList.Api/TodoList.Api.csproj" Id="4eaf5755-e6d6-4ef1-b644-d23937bd30e9" />
+    <Project Path="src/TodoList.Application/TodoList.Application.csproj" Id="1853d74e-3438-4a04-ab2a-f700bf6c7a1d" />
+    <Project Path="src/TodoList.Domain/TodoList.Domain.csproj" />
+    <Project Path="src/TodoList.Infrastructure/TodoList.Infrastructure.csproj" Id="9c009aca-ac10-44da-ae92-9ac075fe8ce9" />
+  </Folder>
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+</Solution>
