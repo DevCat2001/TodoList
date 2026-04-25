@@ -10,6 +10,7 @@ public class TodoItem : BaseEntity
     public TodoStatus Status { get; private set; }
     public Guid TodoTableId { get; private set; }
 
+    private TodoItem() { }
     internal TodoItem(Guid tableId, string title, string? description = null)
     {
         // l'ID della tabella è obbligatorio, così come il titolo dell'item

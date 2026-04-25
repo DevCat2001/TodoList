@@ -1,6 +1,17 @@
 services:
+  todolist.db:
+    image: postgres:latest
+    environment:
+      - POSTGRES_DB=todolist_db
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+    ports:
+      - "5432:5432"
+
   todolist.api:
     image: ${DOCKER_REGISTRY-}todolistapi
     build:
       context: .
       dockerfile: src/TodoList.Api/Dockerfile
+    depends_on:
+      - todolist.db

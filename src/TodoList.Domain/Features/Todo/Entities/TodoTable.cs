@@ -11,6 +11,7 @@ public class TodoTable : BaseEntity
     private readonly List<TodoItem> _item = new();
     public virtual IReadOnlyCollection<TodoItem> Items => _item.AsReadOnly();
 
+    private TodoTable() { }
     public TodoTable(string title, string? description = null)
     {
         Id = Guid.NewGuid();
