@@ -5,7 +5,7 @@ using TodoList.Domain.Features.Todo.Interfaces;
 
 namespace TodoList.Application.Features.Todo.Services;
 
-public class TodoService : ITodoService
+public sealed class TodoService : ITodoService
 {
     private readonly ITodoTableRepository _repository;
 

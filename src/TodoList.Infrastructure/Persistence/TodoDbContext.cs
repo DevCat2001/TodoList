@@ -3,7 +3,7 @@ using TodoList.Domain.Features.Todo.Entities;
 
 namespace TodoList.Infrastructure.Persistence;
 
-public class TodoDbContext : DbContext
+public sealed class TodoDbContext : DbContext
 {
     public TodoDbContext(DbContextOptions<TodoDbContext> options) : base(options) { }
 

@@ -6,7 +6,7 @@ namespace TodoList.Api.Features.Todo.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]
-public class TodoController(ITodoService todoService) : ControllerBase
+public sealed class TodoController(ITodoService todoService) : ControllerBase
 {
     /// <summary>
     /// Recupera una tabella e i relativi item.
