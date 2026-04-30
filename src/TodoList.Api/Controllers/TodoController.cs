@@ -1,8 +1,8 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using TodoList.Api.Features.Todo.Contracts;
+using TodoList.Api.Contracts;
 using TodoList.Application.Features.Todo.Interfaces;
 
-namespace TodoList.Api.Features.Todo.Controllers;
+namespace TodoList.Api.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]

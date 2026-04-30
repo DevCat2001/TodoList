@@ -4,7 +4,6 @@ using TodoList.Application.Features.Todo.Interfaces;
 using TodoList.Application.Features.Todo.Services;
 using TodoList.Domain.Features.Todo.Interfaces;
 using TodoList.Infrastructure.Persistence;
-using TodoList.Infrastructure.Persistence.Features.Todo;
 
 var builder = WebApplication.CreateBuilder(args);
 

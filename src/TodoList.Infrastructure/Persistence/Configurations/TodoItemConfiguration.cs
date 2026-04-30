@@ -2,7 +2,7 @@
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 using TodoList.Domain.Features.Todo.Entities;
 
-namespace TodoList.Infrastructure.Persistence.Features.Todo.Configurations;
+namespace TodoList.Infrastructure.Persistence.Configurations;
 
 public class TodoItemConfiguration : IEntityTypeConfiguration<TodoItem>
 {

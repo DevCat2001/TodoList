@@ -1,3 +1,3 @@
-﻿namespace TodoList.Api.Features.Todo.Contracts;
+﻿namespace TodoList.Api.Contracts;
 
 public record CreateTableRequest(string Title, string? Description);

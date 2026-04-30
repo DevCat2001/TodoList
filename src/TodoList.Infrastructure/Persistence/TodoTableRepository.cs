@@ -2,7 +2,7 @@
 using TodoList.Domain.Features.Todo.Entities;
 using TodoList.Domain.Features.Todo.Interfaces;
 
-namespace TodoList.Infrastructure.Persistence.Features.Todo;
+namespace TodoList.Infrastructure.Persistence;
 
 public class TodoTableRepository(TodoDbContext context) : ITodoTableRepository
 {
